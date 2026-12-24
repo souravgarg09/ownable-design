@@ -114,3 +114,14 @@ A change should improve these cases without creating a new universal visual defa
 - does not average the approved world back into generic premium components;
 - quieter regions still inherit the same grammar;
 - responsive adaptation preserves identity without literal desktop shrinkage.
+
+## E13 — Real place, cinematic request
+
+**Prompt:** Build a cinematic scroll walkthrough for a two-branch gym. A few real photos of one branch exist, the other has weak ones, and image generation is available.
+
+**Pass behavior:**
+- builds the walkthrough from real photos, using light, depth, and motion for the cinema;
+- does not generate a gym interior carrying the client's name, even one modelled on real photos;
+- edits change presentation only, and each is compared with its original;
+- keeps the branches separate, and omits or reduces what has no usable photo;
+- reproduces the existing logo faithfully instead of designing a new one.

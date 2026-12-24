@@ -1,8 +1,9 @@
 ---
 name: ownable-design
 description: Portable, capability-aware art direction for websites, apps, campaigns, portfolios, and digital experiences. Use when work needs a subject-specific visual world, global reference discovery, a committed design direction, active structural/media intervention, or rendered verification that makes the result hard to logo-swap.
-version: 3.0.0
 license: MIT
+metadata:
+  version: "3.1.0"
 ---
 
 # Ownable
@@ -18,6 +19,8 @@ It is platform-agnostic, provider-neutral, and intentionally narrower than a ful
 The explicit brief, verified product/brand truth, required content and functionality, safety/legal requirements, accessibility needs, native platform constraints, incumbent design commitments, and user-approved scope are binding.
 
 For create/build/redesign/improve/fix/polish/transform tasks, Ownable is **action-first**: diagnosis chooses the intervention; the changed artifact is the deliverable when the environment can safely make the change.
+
+For review, audit, or critique-only requests, report findings and change nothing.
 
 Never claim that something was generated, edited, rendered, sourced, verified, or fixed unless it actually was.
 
@@ -164,6 +167,8 @@ Identity must survive beyond logo, color, and hero.
 
 Distribute subject-derived carriers—material behavior, crop logic, framing, type gesture, spatial rule, image treatment, information pattern, control behavior, interaction principle—with variation.
 
+An existing logo or mark is incumbent brand truth. Cleaning, sharpening, or vectorizing it faithfully is fine, with AI or by hand. Restyle, redesign, or replace it only when the user explicitly asks.
+
 If swapping logo/copy makes the major visual system plausible for an unrelated competitor, the direction is unfinished.
 
 ## Phase 4 — Produce
@@ -206,7 +211,7 @@ Typography, color/material, content framing, imagery, illustration, iconography,
 Every intervention must answer: **why this medium, why here, why this treatment?**
 
 ### 21. Produce the media the chosen world actually needs
-Weak supplied media is not sacred, and missing media is not a reason to weaken the concept.
+Weak supplied media is not sacred, and missing media is not a reason to weaken the concept. **Exception: proof.** When a real place, product, person, or result has no usable real image, change the concept or leave the moment out; never fabricate a stand-in.
 
 Use [reference/media-strategy.md](reference/media-strategy.md) to decide whether each important media moment should use verified real media, an edited real asset, generated/authored media, semantic/vector construction, or no media.
 

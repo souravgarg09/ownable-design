@@ -2,6 +2,16 @@
 
 All notable changes to Ownable are documented here.
 
+## 3.1.0 — 2026-12-24
+
+- clarified that generated scenes a visitor would take for the client's own place, people, product, or work count as impersonating proof;
+- defined what may and may not change when editing proof media, with a side-by-side check;
+- removed generation as a fallback for missing proof media;
+- allowed faithful logo cleanup, and restyling only when the user explicitly asks;
+- made review-only requests report without changing anything;
+- moved `version` under `metadata` to match the Agent Skills format;
+- added eval E13.
+
 ## 3.0.0 — 2026-09-21
 
 Major architecture consolidation.

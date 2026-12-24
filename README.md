@@ -6,7 +6,7 @@
 
 Portable creative-direction and identity guidance for AI-built websites, apps, campaigns, portfolios, and digital experiences.
 
-[![Version](https://img.shields.io/badge/version-3.0.0-111111)](./CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-3.1.0-111111)](./CHANGELOG.md)
 [![License](https://img.shields.io/badge/license-MIT-111111)](./LICENSE)
 [![Agent Skills](https://img.shields.io/badge/Agent%20Skills-compatible-111111)](https://github.com/vercel-labs/skills)
 
@@ -194,7 +194,7 @@ See [CONTRIBUTING.md](./CONTRIBUTING.md).
 
 ## Version
 
-Current release: **3.0.0**.
+Current release: **3.1.0**.
 
 ## License
 

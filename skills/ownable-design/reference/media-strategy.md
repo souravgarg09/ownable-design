@@ -38,6 +38,12 @@ Examples: real founder/artist/doctor, actual building/store/facility, real produ
 
 Generated imagery may support atmosphere or explanation but must not impersonate proof.
 
+**Judge by what a visitor would believe, not by how the image was made.** AI-generated, AI-styled, and AI-regenerated images all follow the same rule. A cleaned, restyled, or regenerated version of a real photo is fine while it still shows the same real thing (see the proof edit limits in section 6). An invented scene that reads as the client's own premises, equipment, product, team, or work is impersonation, even when it is called cinematic, a hero, or a walkthrough, or was modelled on real photos. Adding the client's name, sign, or logo to an invented place makes it worse. A caption or disclaimer does not repair it.
+
+Keep multiple locations and products separate: never present one branch's photo as another's.
+
+If proof media is missing or too weak to edit, reframe, use a smaller role, choose non-proof media that cannot be mistaken for the real thing, or omit it. Say what is missing.
+
 Web visibility does not equal reuse permission. Prefer first-party, owned, licensed, public-domain, or user-approved production sources.
 
 ## 4. Asset role brief
@@ -81,13 +87,24 @@ When editing is the right move, Ownable may use available capabilities to:
 - upscale/recover detail;
 - create landscape/portrait/mobile/desktop variants.
 
+### Proof edits: presentation may change, facts may not
+
+For documentary proof, light, color, sharpness, crop, perspective, and temporary clutter may change. These may not:
+
+- layout, architecture, fixtures, equipment, signage, or how many there are;
+- product shape, finish, or detail;
+- a person's face, body, or identity;
+- apparent size, condition, or quality beyond what is really there.
+
+Extend a frame only across plain, featureless areas. Replace a background only when the place itself is not the proof. Generative upscaling can invent detail: compare every proof edit side by side with its original, and reject it if anyone who knows the subject would notice a changed fact.
+
 For organic contours, prefer actual matting/cutout to fake geometric clipping.
 
 ## 7. Generated-media authority
 
 When generation is truthful and conceptually better, Ownable may create:
 
-- photographic campaign/supporting imagery;
+- photographic campaign/supporting imagery that cannot be mistaken for the client's real place, people, product, or results;
 - watercolor / gouache;
 - pencil / charcoal / ink / line work;
 - etching / engraving;

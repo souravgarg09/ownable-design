@@ -75,6 +75,8 @@ For important media:
 
 **keep → reframe → edit/transform → replace with stronger verified real media → generate/authored media → remove**
 
+For documentary proof, skip the generate step: when no real media works, remove it or change the concept.
+
 Skip directly to the correct step when obvious. The ladder is not bureaucracy.
 
 ## 7. Motion intervention
